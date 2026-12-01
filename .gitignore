@@ -17,8 +17,7 @@ logs/
 *.log
 
 # Large datasets
-data/main_folder/
-data/small/
+
 
 # Editor files
 .vscode/
