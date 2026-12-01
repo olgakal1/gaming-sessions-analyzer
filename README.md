@@ -70,9 +70,12 @@ The `visualize` command saves the charts in the `images/` folder.
 
 ## Datasets
 
-The project was tested with three dataset sizes: tiny, small, and main.
+The project includes three datasets:
+- `tiny` — Small dataset for testing
+- `small` — Medium-sized dataset
+- `main_folder` — Large dataset with compressed session data
 
-Only the tiny dataset is included in the repository. The larger datasets are kept locally.
+The application supports both CSV and GZIP files.
 
 ## Testing
 
