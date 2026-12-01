@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs
+logs/
+*.log
+
+# Large datasets
+data/main_folder/
+data/small/
+
+# Editor files
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
